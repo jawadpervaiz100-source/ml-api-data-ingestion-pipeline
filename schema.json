@@ -1,0 +1,182 @@
+[
+  {
+    "name": "caller_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "request_time",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "source_ip",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_radius",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_texture",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_perimeter",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_area",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_smoothness",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_compactness",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_concavity",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_concave_points",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_symmetry",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "mean_fractal_dimension",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "radius_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "texture_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "perimeter_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "area_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "smoothness_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "compactness_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "concavity_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "concave_points_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "symmetry_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "fractal_dimension_error",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_radius",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_texture",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_perimeter",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_area",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_smoothness",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_compactness",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_concavity",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_concave_points",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_symmetry",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "worst_fractal_dimension",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "prediction",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "confidence",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "latency_ms",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  }
+]
